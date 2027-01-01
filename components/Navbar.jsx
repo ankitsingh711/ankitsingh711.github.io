@@ -7,9 +7,9 @@ import Logo from './Logo';
 
 const navLinks = [
   { label: 'About', href: '#about', num: '01' },
-  { label: 'Skills', href: '#skills', num: '02' },
-  { label: 'Experience', href: '#experience', num: '03' },
-  { label: 'Projects', href: '#projects', num: '04' },
+  { label: 'Services', href: '#services', num: '02' },
+  { label: 'Process', href: '#process', num: '03' },
+  { label: 'Work', href: '#projects', num: '04' },
   { label: 'YouTube', href: '#youtube', num: '05' },
   { label: 'Contact', href: '#contact', num: '06' },
 ];
@@ -39,13 +39,6 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const handleResumeDownload = () => {
-    const fileId = '1NzgR8nOyQylmmDTaOd1i_MU7OS_OC6uD';
-    window.open(
-      `https://drive.google.com/uc?export=download&id=${fileId}`,
-      '_blank'
-    );
-  };
 
   return (
     <div className="fixed top-4 md:top-6 inset-x-0 z-[100] flex flex-col items-center px-4 md:px-6 pointer-events-none">
@@ -106,12 +99,12 @@ export default function Navbar() {
                 </svg>
               )}
             </button>
-            <button
-              onClick={handleResumeDownload}
+            <a
+              href="#contact"
               className="gradient-primary text-[color:var(--gradient-btn-text)] px-6 py-2.5 rounded-full text-sm font-bold tracking-wide font-inter hover:shadow-glow transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]"
             >
-              Resume
-            </button>
+              Book a call
+            </a>
           </div>
 
           {/* Mobile hamburger */}
@@ -217,16 +210,14 @@ export default function Navbar() {
               transition={{ delay: 0.38, duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
               className="px-6 pt-5 pb-8 flex flex-col gap-3"
             >
-              {/* Resume CTA */}
-              <button
-                onClick={() => { handleResumeDownload(); setIsOpen(false); }}
+              {/* Contact CTA */}
+              <a
+                href="#contact"
+                onClick={() => setIsOpen(false)}
                 className="w-full gradient-primary text-[color:var(--gradient-btn-text)] py-4 rounded-2xl font-manrope font-bold text-base flex items-center justify-center gap-2 hover:opacity-90 active:scale-[0.98] transition-all"
               >
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                </svg>
-                Download Resume
-              </button>
+                Book a free discovery call
+              </a>
 
               {/* Social + Theme row */}
               <div className="flex items-center gap-3">

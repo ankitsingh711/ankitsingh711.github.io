@@ -220,7 +220,7 @@ export default function YouTubeVideos() {
           {/* Section marker */}
           <motion.div variants={fadeIn('right', 'tween', 0, 0.5)} className="flex items-center gap-4 mb-10">
             <span className="font-mono text-primary/50 text-xs font-bold tracking-[0.22em] select-none">
-              08 / YOUTUBE
+              09 / YOUTUBE
             </span>
             <div className="h-px flex-1 max-w-[72px]" style={{ background: 'linear-gradient(to right, rgba(159,167,255,0.4), transparent)' }} />
           </motion.div>

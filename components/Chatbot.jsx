@@ -11,7 +11,7 @@ export default function Chatbot() {
 
   // Chat State
   const [messages, setMessages] = useState([
-    { role: 'assistant', content: "Hi! I'm Ankit's AI assistant. Ask me anything about his skills, projects, or background — or type \"book a meeting\" to schedule a call!" }
+    { role: 'assistant', content: "Hi! I'm the Ankoder AI assistant. Ask me about our services, our work or how we run projects — or type \"book a call\" to schedule a free discovery call." }
   ]);
   const [input, setInput] = useState('');
   const [isTyping, setIsTyping] = useState(false);
@@ -72,7 +72,7 @@ export default function Chatbot() {
               actionMessage += `\n*✉️ Opening direct email form...*`;
             } else if (tool.function.name === 'open_calendly') {
               setView('calendly');
-              actionMessage = actionMessage || "Let me open Ankit's calendar for you right now! Pick a time that works for you.";
+              actionMessage = actionMessage || "Let me open the calendar for you right now. Pick a time that works for you.";
               actionMessage += `\n*📅 Opening Calendly scheduler...*`;
             }
           }
@@ -157,7 +157,7 @@ export default function Chatbot() {
                   AI
                 </div>
                 <div>
-                  <h3 className="text-on-background font-manrope font-semibold text-sm">Ankit&apos;s AI Proxy</h3>
+                  <h3 className="text-on-background font-manrope font-semibold text-sm">Ankoder AI Assistant</h3>
                   <div className="flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
                     <span className="text-on-surface-variant text-[10px] font-inter uppercase tracking-wider">Online (Groq)</span>
@@ -241,7 +241,7 @@ export default function Chatbot() {
               {view === 'email' && (
                 <div className="p-5 h-full flex flex-col justify-center animate-in fade-in zoom-in duration-300">
                   <h4 className="text-on-background font-manrope font-semibold text-lg mb-2">Send Direct Email</h4>
-                  <p className="text-on-surface-variant text-xs mb-6 font-inter">Skip the chat and send an email straight to Ankit&apos;s personal inbox.</p>
+                  <p className="text-on-surface-variant text-xs mb-6 font-inter">Skip the chat and send an email straight to the Ankoder team.</p>
 
                   <form onSubmit={handleSendEmail} className="space-y-4 w-full">
                     <div>
@@ -257,7 +257,7 @@ export default function Chatbot() {
                     </div>
                     <div>
                       <textarea
-                        placeholder="How can I help you?"
+                        placeholder="What do you want to build?"
                         rows={4}
                         required
                         disabled={emailStatus !== 'idle'}
@@ -281,7 +281,7 @@ export default function Chatbot() {
               {view === 'calendly' && (
                 <div className="flex flex-col h-full animate-in fade-in duration-300">
                   <div className="px-5 pb-3 shrink-0">
-                    <h4 className="text-on-background font-manrope font-semibold text-base mb-0.5">Book a Meeting</h4>
+                    <h4 className="text-on-background font-manrope font-semibold text-base mb-0.5">Book a free discovery call</h4>
                     <p className="text-on-surface-variant text-xs font-inter">Pick a time that works for you — invites sent to both parties automatically.</p>
                   </div>
                   <div className="flex-1 relative">
@@ -321,7 +321,7 @@ export default function Chatbot() {
                     value={input}
                     onChange={(e) => setInput(e.target.value)}
                     disabled={isTyping}
-                    placeholder="Ask about Ankit..."
+                    placeholder="Ask about Ankoder..."
                     className="w-full bg-surface-container-highest text-on-surface text-sm px-6 py-4 pr-[3.5rem] rounded-[2rem] focus:ring-2 focus:ring-primary/50 focus:outline-none shadow-[0_2px_15px_-3px_rgba(0,0,0,0.05)] dark:shadow-none disabled:opacity-50 transition-all font-inter placeholder:text-on-surface-variant/50"
                   />
                   <button

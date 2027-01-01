@@ -9,6 +9,7 @@ const projects = [
   {
     id: 0,
     title: 'Chumley.ai — Workforce Intelligence',
+    result: 'Payroll processing time cut by 60%',
     tag: 'SaaS / AI',
     tagColor: 'primary',
     description:
@@ -24,6 +25,7 @@ const projects = [
   {
     id: 1,
     title: 'DocuMind — RAG Document Q&A',
+    result: '10,000+ pages an hour at 94% retrieval accuracy',
     tag: 'AI / LLM',
     tagColor: 'secondary',
     description:
@@ -39,6 +41,7 @@ const projects = [
   {
     id: 2,
     title: 'bepay — Merchant Dashboard',
+    result: 'Shipped in 3 weeks, 120+ merchants in month one',
     tag: 'Fintech',
     tagColor: 'primary',
     description:
@@ -53,6 +56,7 @@ const projects = [
   {
     id: 3,
     title: 'LearnHub — AI Course Platform',
+    result: '3,000+ learners, rated 4.7/5',
     tag: 'EdTech / AI',
     tagColor: 'tertiary',
     description:
@@ -67,7 +71,8 @@ const projects = [
   {
     id: 4,
     title: 'SGTraDex',
-    tag: 'Enterprise',
+    result: 'API response times improved by 45%',
+    tag: 'Previous experience',
     tagColor: 'primary',
     description:
       'Enterprise supply chain data exchange platform serving 100K+ users across Southeast Asia. Optimised API response times by 45% and reduced data sync failures from 8% to 0.3%.',
@@ -81,7 +86,8 @@ const projects = [
   {
     id: 5,
     title: 'Six Flags Web App',
-    tag: 'Scale',
+    result: 'Booking conversion rate up 22%',
+    tag: 'Previous experience',
     tagColor: 'secondary',
     description:
       'Ticketing and visitor management system for one of the largest theme park chains in the world — 25+ parks, millions of annual visitors. Improved booking flow conversion rate by 22% through UX and performance optimisations.',
@@ -95,7 +101,8 @@ const projects = [
   {
     id: 6,
     title: 'StylerApp',
-    tag: 'Full Stack',
+    result: '5,000+ beta users, 78% satisfaction',
+    tag: 'AI / Retail',
     tagColor: 'tertiary',
     description:
       'AI-powered fashion recommendation engine using computer vision and collaborative filtering. Delivers personalised outfit suggestions with 78% user satisfaction score. 5,000+ active users in beta.',
@@ -109,7 +116,8 @@ const projects = [
   {
     id: 7,
     title: 'SmileSlot',
-    tag: 'Full Stack',
+    result: 'No-shows down 35% across 15+ clinics',
+    tag: 'Healthcare',
     tagColor: 'primary',
     description:
       'Dental clinic booking and patient management platform. Reduced no-show appointments by 35% through automated SMS reminders. Deployed across 15+ clinics managing 500+ daily appointments.',
@@ -261,8 +269,8 @@ export default function Projects() {
 
         {/* Heading clip reveal */}
         {[
-          { text: 'Featured', stroke: false },
-          { text: 'Projects', stroke: true },
+          { text: "Results We've", stroke: false },
+          { text: 'Delivered', stroke: true },
         ].map(({ text, stroke }, i) => (
           <div key={text} className="overflow-hidden" style={{ marginBottom: i === 0 ? '0.12em' : '1.6rem' }}>
             <motion.div
@@ -350,6 +358,9 @@ export default function Projects() {
                   <h3 className="text-xl font-manrope font-bold text-on-background mb-2">
                     {project.title}
                   </h3>
+                  {project.result && (
+                    <p className="text-secondary font-manrope font-bold text-base mb-2">{project.result}</p>
+                  )}
                   <p className="text-on-surface-variant text-sm leading-relaxed font-inter mb-5 flex-1">
                     {project.description}
                   </p>
@@ -429,6 +440,9 @@ export default function Projects() {
                     <h3 className="text-base font-manrope font-bold text-on-background mb-1.5">
                       {project.title}
                     </h3>
+                    {project.result && (
+                      <p className="text-secondary font-manrope font-bold text-sm mb-1.5">{project.result}</p>
+                    )}
                     <p className="text-on-surface-variant text-xs leading-relaxed font-inter mb-4 flex-1">
                       {project.description}
                     </p>
@@ -454,14 +468,14 @@ export default function Projects() {
           className="mt-16 sui-card p-8 flex flex-col sm:flex-row items-center justify-between gap-6"
         >
           <div>
-            <h3 className="font-manrope font-black text-on-background text-xl mb-1">Like what you see?</h3>
-            <p className="text-on-surface-variant font-inter text-sm">I&apos;m currently available for new projects. Let&apos;s build something great together.</p>
+            <h3 className="font-manrope font-black text-on-background text-xl mb-1">Have a similar problem?</h3>
+            <p className="text-on-surface-variant font-inter text-sm">Tell us about it. The first call is free, and you get a straight answer on whether AI can fix it.</p>
           </div>
           <a
             href="#contact"
             className="btn-shimmer shrink-0 gradient-primary text-[color:var(--gradient-btn-text)] px-8 py-3.5 rounded-xl font-bold font-inter text-sm flex items-center gap-2 hover:scale-[1.03] transition-all duration-300"
           >
-            Start a Project
+            Let&apos;s talk
             <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>

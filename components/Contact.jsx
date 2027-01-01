@@ -88,7 +88,7 @@ export default function Contact() {
           className="flex items-center gap-4 mb-10"
         >
           <span className="font-mono text-primary/50 text-xs font-bold tracking-[0.22em] select-none">
-            09 / CONTACT
+            07 / CONTACT
           </span>
           <div
             className="h-px flex-1 max-w-[72px]"
@@ -98,9 +98,9 @@ export default function Contact() {
 
         {/* Large heading — clip reveals */}
         {[
-          { text: "Let's Build", stroke: false },
-          { text: 'Something', stroke: true },
-          { text: 'Together.', stroke: false },
+          { text: 'Tell Us What', stroke: false },
+          { text: 'You Want', stroke: true },
+          { text: 'to Build.', stroke: false },
         ].map(({ text, stroke }, i) => (
           <div key={text} className="overflow-hidden" style={{ marginBottom: i < 2 ? '0.1em' : '1.6rem' }}>
             <motion.div
@@ -136,7 +136,7 @@ export default function Contact() {
           variants={fadeIn('up', 'tween', 0.42, 0.55)}
           className="text-on-surface-variant font-inter text-base md:text-lg max-w-xl mb-12 leading-relaxed"
         >
-          Pick a time that works for you — invites sent to both parties automatically.
+          Describe the process that eats your team&apos;s time, or the product you have in mind. Pick a time below for a free discovery call and get an honest view on whether it&apos;s worth building.
         </motion.p>
 
         {/* Main grid */}
@@ -157,7 +157,7 @@ export default function Contact() {
                     </svg>
                   </div>
                   <div>
-                    <h3 className="text-on-background font-manrope font-semibold text-base">Book a Meeting</h3>
+                    <h3 className="text-on-background font-manrope font-semibold text-base">Book a free discovery call</h3>
                     <p className="text-on-surface-variant text-xs font-inter">Invites sent to both parties automatically</p>
                   </div>
                 </div>
@@ -227,7 +227,7 @@ export default function Contact() {
 
             {/* Social row */}
             <div className="sui-card p-5">
-              <p className="text-on-surface-variant text-xs font-inter mb-4 uppercase tracking-wider">Connect with me</p>
+              <p className="text-on-surface-variant text-xs font-inter mb-4 uppercase tracking-wider">Connect with us</p>
               <div className="flex gap-3 flex-wrap">
                 {socials.map((social) => (
                   <a
@@ -278,10 +278,10 @@ export default function Contact() {
                     <p className="text-on-surface-variant text-xs font-inter uppercase tracking-wider">Availability</p>
                     <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-inter font-semibold bg-green-500/10 text-green-400 border border-green-500/20">
                       <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
-                      Open to Work
+                      Taking new projects
                     </span>
                   </div>
-                  <p className="text-on-background font-inter font-medium text-sm">Freelance &amp; Full-time</p>
+                  <p className="text-on-background font-inter font-medium text-sm">AI agents, automation and product builds</p>
                   <div className="mt-3 space-y-1.5">
                     <div className="flex items-center gap-2 text-xs text-on-surface-variant font-inter">
                       <svg className="w-3.5 h-3.5 text-green-400/70 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">

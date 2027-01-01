@@ -19,7 +19,7 @@ export default function Footer() {
               Ready to build something great?
             </h2>
             <p className="text-on-surface-variant font-inter text-sm">
-              I&apos;m available for freelance projects, contracts, and full-time roles.
+              Tell us what you want to build. The first call is free.
             </p>
           </div>
           <a
@@ -39,7 +39,7 @@ export default function Footer() {
         {/* Mono site marker */}
         <div className="pt-8 pb-2">
           <span className="font-mono text-on-surface-variant/30 text-[10px] tracking-[0.25em] uppercase select-none">
-            ankitsingh711.github.io
+            ankoder.com
           </span>
         </div>
 
@@ -52,8 +52,8 @@ export default function Footer() {
               <Logo className="scale-75 sm:scale-90 md:scale-100 origin-left" />
             </a>
             <p className="text-on-surface-variant text-sm font-inter leading-relaxed max-w-xs mb-6">
-              Full Stack Developer passionate about creating innovative web
-              solutions and delivering exceptional user experiences.
+              AI development agency. We build AI agents, automations and
+              AI-powered products for founders and business owners worldwide.
             </p>
             <div className="flex gap-3">
               {[
@@ -107,9 +107,9 @@ export default function Footer() {
             <nav className="space-y-3">
               {[
                 { label: 'About', href: '#about' },
-                { label: 'Skills', href: '#skills' },
-                { label: 'Experience', href: '#experience' },
-                { label: 'Projects', href: '#projects' },
+                { label: 'Services', href: '#services' },
+                { label: 'Process', href: '#process' },
+                { label: 'Work', href: '#projects' },
                 { label: 'Contact', href: '#contact' },
               ].map((link) => (
                 <a

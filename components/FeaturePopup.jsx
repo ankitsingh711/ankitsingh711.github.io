@@ -64,10 +64,10 @@ export default function FeaturePopup() {
 
               {/* Text */}
               <h2 className="text-2xl font-manrope font-bold text-on-background mb-3">
-                New Feature: AI Assistant!
+                Meet the Ankoder AI assistant
               </h2>
               <p className="text-on-surface-variant font-inter leading-relaxed mb-8">
-                I&apos;ve added a smart AI Chatbot to my portfolio. You can directly ask it anything about my experience, skills, or projects. It knows everything about me!
+                This is the kind of thing we build. Ask it about our services, our work or how we run projects, or have it book a discovery call for you.
               </p>
 
               {/* Buttons */}
