@@ -116,9 +116,14 @@ export async function POST(req) {
 
     const chatCompletion = await groq.chat.completions.create({
       messages: apiMessages,
-      model: 'llama-3.3-70b-versatile', 
+      // Groq shut down llama-3.3-70b-versatile on 2026-08-16; this is its recommended replacement.
+      model: 'openai/gpt-oss-120b',
       temperature: 0.5,
-      max_tokens: 500,
+      // gpt-oss is a reasoning model: reasoning tokens count against the limit,
+      // so keep effort low and leave room for the answer itself.
+      reasoning_effort: 'low',
+      include_reasoning: false,
+      max_completion_tokens: 1200,
       tools: tools,
       tool_choice: "auto",
     });
