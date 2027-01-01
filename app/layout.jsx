@@ -1,10 +1,8 @@
 import { Plus_Jakarta_Sans, DM_Sans } from 'next/font/google';
 import './globals.css';
 import ThemeProvider from '@/components/ThemeProvider';
-import CustomCursor from '@/components/CustomCursor';
 import Chatbot from '@/components/Chatbot';
-import FloatingSocials from '@/components/FloatingSocials';
-import FloatingPhone from '@/components/FloatingPhone';
+import FloatingContact from '@/components/FloatingContact';
 
 const manrope = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -52,7 +50,7 @@ export const metadata = {
     siteName: 'Ankoder',
     images: [
       {
-        url: '/images/ankit-profile.jpg',
+        url: '/images/og-ankoder.png',
         width: 1200,
         height: 630,
         alt: 'Ankoder — AI Development Agency',
@@ -65,7 +63,7 @@ export const metadata = {
     description:
       'AI agents, workflow automation and AI-powered products for founders and business owners worldwide.',
     creator: '@AnkitSingh711_',
-    images: ['/images/ankit-profile.jpg'],
+    images: ['/images/og-ankoder.png'],
   },
   robots: {
     index: true,
@@ -114,9 +112,7 @@ export default function RootLayout({ children }) {
           }}
         />
         <ThemeProvider>
-          <CustomCursor />
-<FloatingSocials />
-          <FloatingPhone />
+          <FloatingContact />
           <Chatbot />
           {children}
         </ThemeProvider>

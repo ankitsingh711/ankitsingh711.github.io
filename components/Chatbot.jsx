@@ -64,16 +64,16 @@ export default function Chatbot() {
                 const el = document.getElementById(sectionId);
                 if (el) {
                   el.scrollIntoView({ behavior: 'smooth' });
-                  actionMessage += `\n*🧭 Navigating to ${sectionId} section...*`;
+                  actionMessage += `\n*Scrolled the page to the ${sectionId} section.*`;
                 }
               } catch(e) {}
             } else if (tool.function.name === 'open_email_form') {
               setView('email');
-              actionMessage += `\n*✉️ Opening direct email form...*`;
+              actionMessage += `\n*Opened the email form.*`;
             } else if (tool.function.name === 'open_calendly') {
               setView('calendly');
               actionMessage = actionMessage || "Let me open the calendar for you right now. Pick a time that works for you.";
-              actionMessage += `\n*📅 Opening Calendly scheduler...*`;
+              actionMessage += `\n*Opened the booking calendar.*`;
             }
           }
           setMessages((prev) => [...prev, { role: 'assistant', content: actionMessage.trim() }]);
