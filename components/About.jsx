@@ -6,26 +6,26 @@ import { staggerContainer, fadeIn } from '@/utils/motion';
 const stats = [
   {
     value: '3+',
-    label: 'Years Experience',
-    desc: 'Building production-grade applications',
+    label: 'Years Building',
+    desc: 'Production software for international clients',
     color: 'primary',
   },
   {
     value: '10+',
     label: 'Projects Delivered',
-    desc: 'Enterprise & creative applications',
+    desc: 'Web platforms, SaaS and AI systems',
     color: 'secondary',
   },
   {
     value: '8+',
     label: 'AI Apps Built',
-    desc: 'Agentic AI, RAG, LLM systems',
+    desc: 'Agents, RAG and LLM systems',
     color: 'tertiary',
   },
   {
     value: '20+',
     label: 'Technologies',
-    desc: 'Frontend, Backend, Cloud & AI',
+    desc: 'Frontend, backend, cloud and AI',
     color: 'primary',
   },
 ];
@@ -75,7 +75,7 @@ export default function About() {
             {/* Heading — clip reveal */}
             {[
               { text: 'Who', stroke: false },
-              { text: 'I Am', stroke: true },
+              { text: 'We Are', stroke: true },
             ].map(({ text, stroke }, i) => (
               <div key={text} className="overflow-hidden" style={{ marginBottom: i === 0 ? '0.12em' : '1.6rem' }}>
                 <motion.div
@@ -109,97 +109,22 @@ export default function About() {
             {/* Bio paragraphs */}
             <motion.div variants={fadeIn('right', 'tween', 0.35, 0.6)} className="space-y-5">
               <p className="text-on-surface-variant font-inter text-base leading-relaxed mb-5">
-                I&apos;m a Full Stack &amp; AI Engineer who genuinely enjoys the hard parts — the architecture decisions at 2am, the RAG pipeline that wouldn&apos;t retrieve, the microservice that needed one more retry strategy. I&apos;ve spent 3+ years turning ambiguous product ideas into systems that actually scale.
+                Ankoder is an AI development agency founded by Ankit Singh, an engineer with over three years building production systems for international clients.
+              </p>
+              <p className="text-on-surface-variant font-inter text-base leading-relaxed mb-5">
+                Most agencies are strong at either software engineering or AI. We do both, which means we can own an AI feature end to end: the prompts and retrieval, the backend that runs it, and the interface your users see.
               </p>
               <p className="text-on-surface-variant font-inter text-base leading-relaxed">
-                My edge is the intersection of deep backend engineering and applied AI. Most teams have one or the other. I speak both languages — which means I can own an LLM feature end-to-end, from prompt design and vector store tuning to the Node.js API and React UI that ships it to users.
+                We are engineers first. You get a straight answer on what AI can and can&apos;t do for your business before you spend anything.
               </p>
               <div className="mt-5 inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-red-500/20 bg-red-500/5">
                 <svg className="w-4 h-4 text-red-500 shrink-0" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M23.498 6.186a2.96 2.96 0 00-2.083-2.091C19.58 3.6 12 3.6 12 3.6s-7.58 0-9.415.495A2.96 2.96 0 00.502 6.186C0 8.03 0 12 0 12s0 3.97.502 5.814a2.96 2.96 0 002.083 2.091c1.835.495 9.415.495 9.415.495s7.58 0 9.415-.495a2.96 2.96 0 002.083-2.091c.502-1.844.502-5.814.502-5.814s0-3.97-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                 </svg>
-                <span className="text-on-surface-variant text-xs font-inter">I also teach Full Stack &amp; AI engineering on <a href="https://youtube.com/@ankkoder" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:text-red-300 font-semibold transition-colors">@ankkoder</a> — making complex concepts accessible for everyone learning to build.</span>
+                <span className="text-on-surface-variant text-xs font-inter">Our founder also teaches full stack and AI engineering on <a href="https://youtube.com/@ankkoder" target="_blank" rel="noopener noreferrer" className="text-red-400 hover:text-red-300 font-semibold transition-colors">@ankkoder</a>.</span>
               </div>
             </motion.div>
 
-            {/* Code terminal */}
-            <motion.div variants={fadeIn('up', 'tween', 0.45, 0.6)} className="code-glass p-5 mt-8">
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-3 h-3 rounded-full bg-red-400/60" />
-                <div className="w-3 h-3 rounded-full bg-yellow-400/60" />
-                <div className="w-3 h-3 rounded-full bg-green-400/60" />
-                <span className="ml-3 text-on-surface-variant/60 text-xs font-mono">
-                  ankit.config.js
-                </span>
-              </div>
-              <pre className="text-sm font-mono leading-relaxed overflow-x-auto">
-                <code>
-                  <span className="text-tertiary">const</span>{' '}
-                  <span className="text-on-background">developer</span>{' '}
-                  <span className="text-on-surface-variant">=</span>{' '}
-                  <span className="text-tertiary">{'{'}</span>
-                  {'\n'}
-                  {'  '}
-                  <span className="text-secondary">name</span>
-                  <span className="text-on-surface-variant">:</span>{' '}
-                  <span className="text-primary">&quot;Ankit Singh&quot;</span>,{'\n'}
-                  {'  '}
-                  <span className="text-secondary">role</span>
-                  <span className="text-on-surface-variant">:</span>{' '}
-                  <span className="text-primary">&quot;Full Stack Engineer&quot;</span>,{'\n'}
-                  {'  '}
-                  <span className="text-secondary">location</span>
-                  <span className="text-on-surface-variant">:</span>{' '}
-                  <span className="text-primary">&quot;Lucknow, India&quot;</span>,{'\n'}
-                  {'  '}
-                  <span className="text-secondary">stack</span>
-                  <span className="text-on-surface-variant">:</span>{' '}
-                  <span className="text-on-surface-variant">[</span>
-                  <span className="text-primary">&quot;React&quot;</span>
-                  <span className="text-on-surface-variant">,</span>{' '}
-                  <span className="text-primary">&quot;Node&quot;</span>
-                  <span className="text-on-surface-variant">,</span>{' '}
-                  <span className="text-primary">&quot;Cloud&quot;</span>
-                  <span className="text-on-surface-variant">,</span>{' '}
-                  <span className="text-primary">&quot;Agentic AI&quot;</span>
-                  <span className="text-on-surface-variant">,</span>{' '}
-                  <span className="text-primary">&quot;LLM&quot;</span>
-                  <span className="text-on-surface-variant">,</span>{' '}
-                  <span className="text-primary">&quot;RAG&quot;</span>
-                  <span className="text-on-surface-variant">,</span>{' '}
-                  <span className="text-primary">&quot;Python&quot;</span>
-                  <span className="text-on-surface-variant">],</span>
-                  {'\n'}
-                  {'  '}
-                  <span className="text-secondary">available</span>
-                  <span className="text-on-surface-variant">:</span>{' '}
-                  <span className="text-secondary">true</span>
-                  {'\n'}
-                  <span className="text-tertiary">{'}'}</span>;
-                </code>
-              </pre>
-            </motion.div>
-
-            {/* Education card */}
-            <motion.div variants={fadeIn('up', 'tween', 0.55, 0.6)} className="sui-card p-5 mt-5">
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-1.5 h-1.5 rounded-full bg-tertiary" />
-                <span className="font-mono text-[10px] tracking-[0.18em] text-on-surface-variant/50 uppercase">Education</span>
-              </div>
-              <div className="space-y-4">
-                <div>
-                  <div className="text-on-background font-manrope font-bold text-sm">B.Tech — Computer Science</div>
-                  <div className="text-on-surface-variant text-xs font-inter mt-0.5">Dr. A.P.J. Abdul Kalam Technical University</div>
-                  <div className="text-on-surface-variant/50 text-[11px] font-inter mt-0.5">2019 — 2023</div>
-                </div>
-                <div className="h-px bg-white/[0.06]" />
-                <div>
-                  <div className="text-on-background font-manrope font-bold text-sm">Higher Secondary — Science (PCM)</div>
-                  <div className="text-on-surface-variant text-xs font-inter mt-0.5">Kendriya Vidyalaya</div>
-                  <div className="text-on-surface-variant/50 text-[11px] font-inter mt-0.5">2017 — 2019</div>
-                </div>
-              </div>
-            </motion.div>
           </div>
 
           {/* ── RIGHT ── */}
@@ -245,10 +170,10 @@ export default function About() {
               <span className="text-base leading-none">🟢</span>
               <div>
                 <span className="text-on-surface-variant text-xs font-inter uppercase tracking-widest">
-                  Currently in
+                  Based in
                 </span>
                 <p className="text-on-background font-manrope font-bold text-sm mt-0.5">
-                  Lucknow, India
+                  Lucknow, India · working worldwide
                 </p>
               </div>
             </motion.div>
@@ -296,14 +221,14 @@ export default function About() {
                       <span className="text-on-background font-manrope font-bold text-sm">Ankit Singh</span>
                     </div>
                     <p className="text-on-surface-variant text-[11px] font-inter leading-snug mt-0.5">
-                      Full Stack AI Developer @ ChumleyAI · Gen AI + Agentic AI
+                      Founder @ Ankoder · AI agents, automation and AI products
                     </p>
                   </div>
 
                   {/* Stats row */}
                   <div className="flex items-center gap-3 mb-3 pb-3 border-b border-white/[0.06]">
                     <div className="text-center">
-                      <div className="text-on-background font-manrope font-black text-base leading-none" style={{ background: 'linear-gradient(135deg, #0A66C2, #00A0DC)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>11K+</div>
+                      <div className="text-on-background font-manrope font-black text-base leading-none" style={{ background: 'linear-gradient(135deg, #0A66C2, #00A0DC)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>14K+</div>
                       <div className="text-on-surface-variant text-[10px] font-inter mt-0.5">Followers</div>
                     </div>
                     <div className="w-px h-6 bg-white/[0.08]" />

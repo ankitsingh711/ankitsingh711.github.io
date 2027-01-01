@@ -37,7 +37,7 @@ export default function GithubContributions() {
           className="flex items-center gap-4 mb-10"
         >
           <span className="font-mono text-primary/50 text-xs font-bold tracking-[0.22em] select-none">
-            07 / OPEN SOURCE
+            08 / OPEN SOURCE
           </span>
           <div
             className="h-px flex-1 max-w-[72px]"

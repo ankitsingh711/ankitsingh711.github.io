@@ -3,7 +3,7 @@ import Hero from '@/components/Hero';
 import ClientLogos from '@/components/ClientLogos';
 import About from '@/components/About';
 import Skills from '@/components/Skills';
-import Experience from '@/components/Experience';
+import Process from '@/components/Process';
 import Projects from '@/components/Projects';
 import GithubContributions from '@/components/GithubContributions';
 import YouTubeVideos from '@/components/YouTubeVideos';
@@ -21,12 +21,12 @@ export default function Home() {
         <ClientLogos />
         <About />
         <Skills />
-        <Experience />
+        <Process />
         <Projects />
         <Testimonials />
+        <Contact />
         <GithubContributions />
         <YouTubeVideos />
-        <Contact />
       </main>
       <Footer />
       <BackToTop />

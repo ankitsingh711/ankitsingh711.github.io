@@ -130,6 +130,33 @@ const aiSkillGroups = [
   },
 ];
 
+const services = [
+  {
+    title: 'AI agents and chatbots',
+    desc: 'Assistants for support, sales and internal teams, connected to your own data and tools.',
+    color: 'secondary',
+    path: 'M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z',
+  },
+  {
+    title: 'Workflow automation',
+    desc: 'Repetitive work such as data entry, reporting and follow-ups, handed over to AI.',
+    color: 'primary',
+    path: 'M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15',
+  },
+  {
+    title: 'AI product MVPs',
+    desc: 'A working first version of your AI product, ready for users and investors.',
+    color: 'tertiary',
+    path: 'M13 10V3L4 14h7v7l9-11h-7z',
+  },
+  {
+    title: 'Web and mobile apps',
+    desc: 'Full applications with AI built in where it helps.',
+    color: 'primary',
+    path: 'M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z',
+  },
+];
+
 const colorMap = {
   primary:   { icon: 'bg-primary/10 text-primary',   border: 'border-primary/40',   text: 'text-primary' },
   secondary: { icon: 'bg-secondary/10 text-secondary', border: 'border-secondary/40', text: 'text-secondary' },
@@ -191,12 +218,12 @@ const skillCategories = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="section-padding relative overflow-hidden section-divider">
+    <section id="services" className="section-padding relative overflow-hidden section-divider">
       <div className="absolute inset-0 dot-grid pointer-events-none" />
       <div className="absolute inset-0 section-glow pointer-events-none" />
 
       <div className="absolute top-10 right-6 lg:right-12 select-none pointer-events-none">
-        <span className="section-bg-label">SKILLS</span>
+        <span className="section-bg-label">SERVICES</span>
       </div>
 
       <motion.div
@@ -208,14 +235,14 @@ export default function Skills() {
       >
         {/* Section marker */}
         <motion.div variants={fadeIn('right', 'tween', 0, 0.5)} className="flex items-center gap-4 mb-10">
-          <span className="font-mono text-primary/50 text-xs font-bold tracking-[0.22em] select-none">03 / SKILLS</span>
+          <span className="font-mono text-primary/50 text-xs font-bold tracking-[0.22em] select-none">03 / SERVICES</span>
           <div className="h-px flex-1 max-w-[72px]" style={{ background: 'linear-gradient(to right, rgba(159,167,255,0.4), transparent)' }} />
         </motion.div>
 
         {/* Heading */}
         {[
-          { text: 'Technical', stroke: false },
-          { text: 'Arsenal', stroke: true },
+          { text: 'What We', stroke: false },
+          { text: 'Build', stroke: true },
         ].map(({ text, stroke }, i) => (
           <div key={text} className="overflow-hidden" style={{ marginBottom: i === 0 ? '0.12em' : '1.6rem' }}>
             <motion.div
@@ -239,6 +266,34 @@ export default function Skills() {
           variants={{ hidden: { scaleX: 0 }, show: { scaleX: 1, transition: { duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: 0.28 } } }}
           className="origin-left gradient-line mb-12"
         />
+
+        {/* Services */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-14">
+          {services.map((service, index) => {
+            const colors = colorMap[service.color];
+            return (
+              <motion.div
+                key={service.title}
+                variants={fadeIn('up', 'tween', 0.1 + index * 0.08, 0.55)}
+                className="sui-card p-6 sm:p-8"
+              >
+                <div className={`inline-flex p-2.5 rounded-xl mb-5 ${colors.icon}`}>
+                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={service.path} />
+                  </svg>
+                </div>
+                <h3 className="text-on-background font-manrope font-bold text-lg sm:text-xl mb-2">{service.title}</h3>
+                <p className="text-on-surface-variant font-inter text-sm sm:text-base leading-relaxed">{service.desc}</p>
+              </motion.div>
+            );
+          })}
+        </div>
+
+        {/* Tech we use */}
+        <motion.div variants={fadeIn('right', 'tween', 0.2, 0.5)} className="flex items-center gap-4 mb-6">
+          <span className="font-mono text-on-surface-variant/50 text-xs font-bold tracking-[0.22em] select-none uppercase">Tech we use</span>
+          <div className="h-px flex-1" style={{ background: 'linear-gradient(to right, rgba(255,255,255,0.08), transparent)' }} />
+        </motion.div>
 
         {/* Category strips with logo chips */}
         <div className="space-y-4 mb-6">
@@ -302,7 +357,7 @@ export default function Skills() {
             </div>
             <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-inter font-medium bg-secondary/10 text-secondary border border-secondary/20">
               <span className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />
-              AI Engineer
+              AI First
             </span>
           </div>
 

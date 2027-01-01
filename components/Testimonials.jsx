@@ -97,7 +97,7 @@ export default function Testimonials() {
         {/* Heading */}
         {[
           { text: 'What Clients', stroke: false },
-          { text: 'Say About Me', stroke: true },
+          { text: 'Say', stroke: true },
         ].map(({ text, stroke }, i) => (
           <div key={text} className="overflow-hidden" style={{ marginBottom: i === 0 ? '0.12em' : '1.6rem' }}>
             <motion.div

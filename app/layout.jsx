@@ -22,51 +22,48 @@ const inter = DM_Sans({
 });
 
 export const metadata = {
-  title: 'Ankit Singh — Full Stack & AI Engineer',
+  title: 'Ankoder — AI Development Agency',
   description:
-    'Ankit Singh is a Full Stack & AI Engineer based in Lucknow, India. 3+ years building production web platforms, LLM agents, RAG pipelines, and cloud-native architectures. Available for freelance and full-time roles.',
+    'Ankoder builds AI agents, workflow automations and AI-powered products for founders and business owners worldwide.',
   keywords: [
-    'Ankit Singh',
-    'Full Stack Developer',
-    'AI Engineer',
-    'LLM Engineer',
+    'Ankoder',
+    'AI development agency',
+    'AI agents',
+    'AI chatbots',
+    'Workflow automation',
+    'AI product MVP',
+    'Generative AI',
+    'LLM applications',
     'RAG',
-    'LangChain',
-    'React Developer',
-    'Node.js Developer',
-    'Next.js',
-    'Portfolio',
-    'Software Engineer',
-    'AI Agent',
-    'Cloud Architect',
-    'Lucknow',
-    'India',
+    'AI integration',
+    'Web and mobile app development',
+    'Ankit Singh',
   ],
   authors: [{ name: 'Ankit Singh', url: 'https://ankoder.com' }],
-  creator: 'Ankit Singh',
+  creator: 'Ankoder',
   metadataBase: new URL('https://ankoder.com'),
   openGraph: {
     type: 'website',
     locale: 'en_US',
     url: 'https://ankoder.com',
-    title: 'Ankit Singh — Full Stack & AI Engineer',
+    title: 'Ankoder — AI Development Agency',
     description:
-      'Building AI-powered products from idea to production. 3+ years, 10+ projects, 8+ AI apps shipped.',
-    siteName: 'Ankit Singh Portfolio',
+      'AI agents, workflow automation and AI-powered products for founders and business owners worldwide.',
+    siteName: 'Ankoder',
     images: [
       {
         url: '/images/ankit-profile.jpg',
         width: 1200,
         height: 630,
-        alt: 'Ankit Singh — Full Stack & AI Engineer',
+        alt: 'Ankoder — AI Development Agency',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Ankit Singh — Full Stack & AI Engineer',
+    title: 'Ankoder — AI Development Agency',
     description:
-      'Building AI-powered products from idea to production. 3+ years, 10+ projects, 8+ AI apps shipped.',
+      'AI agents, workflow automation and AI-powered products for founders and business owners worldwide.',
     creator: '@AnkitSingh711_',
     images: ['/images/ankit-profile.jpg'],
   },
@@ -96,19 +93,23 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               '@context': 'https://schema.org',
-              '@type': 'Person',
-              name: 'Ankit Singh',
+              '@type': 'Organization',
+              name: 'Ankoder',
               url: 'https://ankoder.com',
-              jobTitle: 'Full Stack & AI Engineer',
-              worksFor: { '@type': 'Organization', name: 'Tuna Software Solution Pvt. Ltd.' },
+              description:
+                'AI development agency building AI agents, workflow automations and AI-powered products for founders and business owners worldwide.',
+              founder: {
+                '@type': 'Person',
+                name: 'Ankit Singh',
+                jobTitle: 'Founder',
+                sameAs: ['https://linkedin.com/in/ankit-singh2127', 'https://github.com/ankitsingh711'],
+              },
               address: { '@type': 'PostalAddress', addressLocality: 'Lucknow', addressCountry: 'IN' },
               sameAs: [
-                'https://github.com/ankitsingh711',
-                'https://linkedin.com/in/ankit-singh2127',
-                'https://twitter.com/AnkitSingh711_',
+                'https://www.linkedin.com/company/ankoder',
                 'https://www.youtube.com/@ankkoder',
               ],
-              knowsAbout: ['React', 'Next.js', 'Node.js', 'AI Engineering', 'LangChain', 'RAG', 'AWS', 'TypeScript'],
+              knowsAbout: ['AI agents', 'AI chatbots', 'Workflow automation', 'Generative AI', 'RAG', 'LLM applications', 'Web development', 'Mobile app development'],
             }),
           }}
         />

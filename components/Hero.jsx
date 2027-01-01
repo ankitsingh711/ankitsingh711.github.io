@@ -45,7 +45,7 @@ export default function Hero() {
             transition={{ duration: 0.3, ease: 'easeOut' }}
             className="flex items-center gap-4 mb-10"
           >
-            <span className="font-mono text-primary/50 text-xs font-bold tracking-[0.22em] select-none">01 / PORTFOLIO</span>
+            <span className="font-mono text-primary/50 text-xs font-bold tracking-[0.22em] select-none">01 / AI DEVELOPMENT AGENCY</span>
             <div className="h-px flex-1 max-w-[72px]" style={{ background: 'linear-gradient(to right, rgba(159,167,255,0.4), transparent)' }} />
           </motion.div>
 
@@ -57,9 +57,9 @@ export default function Hero() {
             className="flex flex-wrap gap-2 mb-10"
           >
             {[
-              { label: 'Full Stack', dot: false },
-              { label: 'AI Engineer', dot: true },
-              { label: 'Cloud Architect', dot: false },
+              { label: 'AI Agents', dot: true },
+              { label: 'Automation', dot: false },
+              { label: 'AI Products', dot: false },
             ].map(({ label, dot }) => (
               <span key={label} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-[11px] font-inter font-semibold uppercase tracking-widest border border-white/[0.07] text-on-surface-variant" style={{ background: 'rgba(255,255,255,0.025)' }}>
                 {dot && <span className="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse" />}
@@ -97,7 +97,7 @@ export default function Hero() {
             transition={{ delay: 0.2, duration: 0.3 }}
             className="text-on-surface-variant/70 font-inter text-sm tracking-wide mb-6"
           >
-            Helping B2B SaaS teams ship <span className="text-primary font-semibold">AI-powered features</span> — fast, clean, and built to scale.
+            For founders and business owners in the <span className="text-primary font-semibold">US, UK, Europe, the Middle East and Australia</span>.
           </motion.p>
 
           {/* Gradient divider line */}
@@ -122,7 +122,7 @@ export default function Hero() {
               </div>
             </div>
             <div>
-              <div className="text-on-background font-manrope font-bold text-sm">Ankit Singh</div>
+              <div className="text-on-background font-manrope font-bold text-sm">Ankit Singh <span className="text-on-surface-variant/60 font-medium">· Founder</span></div>
               <div className="flex items-center gap-1.5 mt-0.5">
                 <span className="w-1.5 h-1.5 rounded-full bg-secondary" />
                 <span className="text-on-surface-variant/60 font-inter text-xs">Lucknow, India</span>
@@ -137,7 +137,7 @@ export default function Hero() {
             transition={{ delay: 0.3, duration: 0.35 }}
             className="text-on-surface-variant font-inter text-base md:text-lg leading-relaxed max-w-[440px] mb-10"
           >
-            3+ years crafting production web platforms and AI-powered agents. I turn complex engineering problems into elegant, scalable solutions.
+            We build AI agents, automations and AI-powered products that take real work off your team.
           </motion.p>
 
           {/* CTAs */}
@@ -148,19 +148,19 @@ export default function Hero() {
             className="flex flex-wrap gap-3 mb-14"
           >
             <a
-              href="#projects"
+              href="#contact"
               className="btn-shimmer group gradient-primary text-[color:var(--gradient-btn-text)] px-7 py-3.5 rounded-xl font-bold font-inter text-sm transition-all duration-300 hover:scale-[1.03] active:scale-[0.97] flex items-center gap-2.5"
             >
-              View Projects
+              Book a free discovery call
               <svg className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </a>
             <a
-              href="#contact"
+              href="#projects"
               className="btn-shimmer px-7 py-3.5 rounded-xl font-medium font-inter text-sm text-on-surface border border-white/10 hover:border-primary/35 hover:bg-primary/5 transition-all duration-300"
             >
-              Let's Talk
+              See our work
             </a>
           </motion.div>
 
@@ -172,7 +172,7 @@ export default function Hero() {
             className="flex items-stretch gap-7"
           >
             {[
-              { v: '3+',  l: 'Years Exp' },
+              { v: '3+',  l: 'Years Building' },
               { v: '10+', l: 'Projects' },
               { v: '8+',  l: 'AI Apps' },
             ].map(({ v, l }, i) => (
@@ -211,7 +211,7 @@ export default function Hero() {
           <motion.div style={{ x: imgX, y: imgY }} className="absolute inset-0 scale-[1.08]">
             <Image
               src="/images/ankit-profile.webp"
-              alt="Ankit Singh — Full Stack & AI Engineer"
+              alt="Ankit Singh, founder of Ankoder"
               fill
               priority
               fetchPriority="high"
@@ -236,7 +236,7 @@ export default function Hero() {
               </div>
               <div>
                 <div className="text-on-background text-sm font-manrope font-bold">Available</div>
-                <div className="text-on-surface-variant/60 text-xs font-inter">Open to new projects</div>
+                <div className="text-on-surface-variant/60 text-xs font-inter">Taking new projects</div>
               </div>
             </div>
           </motion.div>
@@ -257,6 +257,7 @@ export default function Hero() {
                 </svg>
               </div>
               <div className="text-on-surface-variant/50 text-xs font-inter">Workforce Intelligence SaaS</div>
+              <div className="text-secondary/80 text-xs font-inter font-semibold mt-1">Payroll time cut by 60%</div>
             </div>
           </motion.div>
 

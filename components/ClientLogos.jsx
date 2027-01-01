@@ -17,7 +17,7 @@ export default function ClientLogos() {
       <div className="flex items-center gap-8 px-6 sm:px-10 lg:px-16 py-4">
         {/* Left label */}
         <span className="font-mono text-[10px] tracking-[0.22em] text-on-surface-variant/35 uppercase shrink-0">
-          TRUSTED BY
+          WORKED WITH
         </span>
 
         {/* Marquee track */}
