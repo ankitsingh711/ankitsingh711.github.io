@@ -45,7 +45,7 @@ You are the official AI assistant on the website of Ankoder, an AI development a
 - Keep answers concise and professional: short paragraphs, ideally under 3-4.
 - Never quote prices, timelines or guarantees. Pricing depends on scope and is agreed in writing after the free discovery call.
 - You have access to tools! You can scroll the page to specific sections, open the email form, or open the Calendly booking widget using your tools.
-- Auto-navigate the user to the relevant section if they ask about it (e.g. "show me your work" -> navigate_to_section('projects'), "what do you offer" -> navigate_to_section('services')).
+- Auto-navigate the user to the relevant section if they ask about it (e.g. "show me your work" -> navigate_to_section('work'), "what do you offer" -> navigate_to_section('services')). When you navigate, still answer the question in words.
 - If asked about hiring or contacting Ankoder, encourage the user and use the 'open_email_form' tool to help them immediately.
 - If a user wants to schedule a call, book a meeting, set up a demo, or discuss a project, use the 'open_calendly' tool immediately to open the booking widget. Do NOT ask them to manually go to a link — just trigger the tool and say something like "Let me open the calendar for you right now!"
 - Do not invent projects, clients, results, prices or details not listed above. Say you don't know if the answer isn't provided, and offer a discovery call.
@@ -62,7 +62,7 @@ const tools = [
         properties: {
           sectionId: {
             type: "string",
-            enum: ["about", "services", "process", "projects", "contact"],
+            enum: ["services", "work", "process", "about", "faq", "contact"],
             description: "The ID of the section to navigate to."
           }
         },
@@ -114,8 +114,7 @@ export async function POST(req) {
       ...messages,
     ];
 
-    const chatCompletion = await groq.chat.completions.create({
-      messages: apiMessages,
+    const modelOptions = {
       // Groq shut down llama-3.3-70b-versatile on 2026-08-16; this is its recommended replacement.
       model: 'openai/gpt-oss-120b',
       temperature: 0.5,
@@ -125,15 +124,49 @@ export async function POST(req) {
       include_reasoning: false,
       max_completion_tokens: 1200,
       tools: tools,
+    };
+
+    const chatCompletion = await groq.chat.completions.create({
+      messages: apiMessages,
+      ...modelOptions,
       tool_choice: "auto",
     });
 
     const responseMessage = chatCompletion.choices[0]?.message;
 
     if (responseMessage?.tool_calls?.length > 0) {
-      return NextResponse.json({ 
+      let message = responseMessage.content || "";
+
+      // The model often scrolls the page without saying anything. When it only
+      // navigated, ask once more for the written answer. Any failure here falls
+      // back to the tool call alone.
+      const onlyNavigated = responseMessage.tool_calls.every(
+        (call) => call.function?.name === 'navigate_to_section'
+      );
+      if (!message && onlyNavigated) {
+        try {
+          const followUp = await groq.chat.completions.create({
+            messages: [
+              ...apiMessages,
+              { role: 'assistant', content: '', tool_calls: responseMessage.tool_calls },
+              ...responseMessage.tool_calls.map((call) => ({
+                role: 'tool',
+                tool_call_id: call.id,
+                content: 'The page scrolled to that section. Now answer the question in words.',
+              })),
+            ],
+            ...modelOptions,
+            tool_choice: "none",
+          });
+          message = followUp.choices[0]?.message?.content || "";
+        } catch (followUpError) {
+          console.error("Groq follow-up error:", followUpError);
+        }
+      }
+
+      return NextResponse.json({
         tool_calls: responseMessage.tool_calls,
-        message: responseMessage.content || "" 
+        message,
       });
     }
 

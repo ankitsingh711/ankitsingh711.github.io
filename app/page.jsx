@@ -1,16 +1,14 @@
 import Navbar from '@/components/Navbar';
 import Hero from '@/components/Hero';
-import ClientLogos from '@/components/ClientLogos';
-import About from '@/components/About';
-import Skills from '@/components/Skills';
+import BuiltStrip from '@/components/BuiltStrip';
+import Services from '@/components/Services';
+import Work from '@/components/Work';
 import Process from '@/components/Process';
-import Projects from '@/components/Projects';
-import GithubContributions from '@/components/GithubContributions';
-import YouTubeVideos from '@/components/YouTubeVideos';
+import About from '@/components/About';
+import Testimonials from '@/components/Testimonials';
+import Faq from '@/components/Faq';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
-import Testimonials from '@/components/Testimonials';
-import BackToTop from '@/components/BackToTop';
 
 export default function Home() {
   return (
@@ -18,18 +16,16 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <ClientLogos />
-        <About />
-        <Skills />
+        <BuiltStrip />
+        <Services />
+        <Work />
         <Process />
-        <Projects />
+        <About />
         <Testimonials />
+        <Faq />
         <Contact />
-        <GithubContributions />
-        <YouTubeVideos />
       </main>
       <Footer />
-      <BackToTop />
     </>
   );
 }

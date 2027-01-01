@@ -2,170 +2,164 @@
 @tailwind components;
 @tailwind utilities;
 
-html {
-  scroll-padding-top: 96px;
-}
-
 /* ═══════════════════════════════════════════════
-   STITCH DESIGN SYSTEM: "The Full-Stack Luminary"
-   Dark + Light Mode with CSS Custom Properties
+   ANKODER — agency design system
+   Layout idea: left-aligned editorial grid on deep ink. Violet is the brand
+   colour; amber is reserved for measured results and nothing else.
    ═══════════════════════════════════════════════ */
 
-/* ─── Dark Mode (Default) ─── */
+/* ─── Dark (default, the brand's home) ─── */
 :root,
 [data-theme='dark'] {
-  --color-background: #060e20;
-  --color-surface: #060e20;
-  --color-surface-container-lowest: #000000;
-  --color-surface-container-low: #091328;
-  --color-surface-container: #0f1930;
-  --color-surface-container-high: #141f38;
-  --color-surface-container-highest: #192540;
-  --color-surface-bright: #1f2b49;
-  --color-surface-variant: #192540;
-  --color-surface-dim: #060e20;
+  color-scheme: dark;
 
-  --color-primary: #9fa7ff;
-  --color-primary-container: #8d98ff;
-  --color-primary-dim: #8a95ff;
-  --color-primary-fixed: #8d98ff;
-  --color-primary-fixed-dim: #7f8af6;
+  --color-background: #0b0a1c;
+  --color-surface: #0b0a1c;
+  --color-surface-container-lowest: #07061a;
+  --color-surface-container-low: #100e26;
+  --color-surface-container: #15122f;
+  --color-surface-container-high: #1b1740;
+  --color-surface-container-highest: #231e4f;
+  --color-surface-bright: #2a2460;
+  --color-surface-variant: #1b1740;
+  --color-surface-dim: #0b0a1c;
 
-  --color-secondary: #62fae3;
-  --color-secondary-container: #006b5f;
-  --color-secondary-dim: #50ebd5;
+  --color-primary: #a68bff;
+  --color-primary-container: #6d3bf5;
+  --color-primary-dim: #8b6bff;
+  --color-primary-fixed: #7c4dff;
+  --color-primary-fixed-dim: #6d3bf5;
 
-  --color-tertiary: #c890ff;
-  --color-tertiary-container: #bc80f8;
-  --color-tertiary-dim: #be83fa;
+  /* Amber: measured results only */
+  --color-secondary: #f5b553;
+  --color-secondary-container: #4a3308;
+  --color-secondary-dim: #e0a03a;
 
-  --color-error: #ff6e84;
-  --color-error-container: #a70138;
-  --color-error-dim: #d73357;
+  --color-tertiary: #d6ccff;
+  --color-tertiary-container: #3a2f7a;
+  --color-tertiary-dim: #bdb0f5;
 
-  --color-on-background: #dee5ff;
-  --color-on-surface: #dee5ff;
-  --color-on-surface-variant: #a3aac4;
-  --color-outline: #6d758c;
-  --color-outline-variant: #40485d;
-  --color-on-primary: #101b8b;
-  --color-on-primary-container: #000a7b;
-  --color-on-secondary: #005c52;
-  --color-on-tertiary: #400072;
+  --color-error: #ff7a90;
+  --color-error-container: #8f1237;
+  --color-error-dim: #e0556e;
 
-  /* Glass / Misc */
-  --glass-bg: rgba(15, 25, 48, 0.6);
-  --glass-subtle-bg: rgba(9, 19, 40, 0.4);
-  --glass-border-color: rgba(64, 72, 93, 0.15);
-  --code-glass-bg: rgba(0, 0, 0, 0.4);
-  --code-glass-border: rgba(159, 167, 255, 0.1);
-  --chip-bg: #192540;
-  --chip-text: #a3aac4;
-  --chip-hover-text: #62fae3;
-  --chip-hover-shadow: rgba(98, 250, 227, 0.12);
-  --selection-bg: rgba(159, 167, 255, 0.3);
-  --selection-text: #dee5ff;
-  --scrollbar-track: #060e20;
-  --scrollbar-thumb: #40485d;
-  --scrollbar-thumb-hover: #6d758c;
-  --input-bg: rgba(0, 0, 0, 0.4);
-  --overlay-bg: rgba(6, 14, 32, 0.7);
-  --grid-line-color: rgba(159, 167, 255, 0.5);
+  --color-on-background: #f1eeff;
+  --color-on-surface: #f1eeff;
+  --color-on-surface-variant: #aaa5c8;
+  --color-outline: #726c98;
+  --color-outline-variant: #2c2856;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #ffffff;
+  --color-on-secondary: #2a1c00;
+  --color-on-tertiary: #1c1350;
 
-  /* Gradients */
-  --gradient-primary: linear-gradient(135deg, #9fa7ff 0%, #8d98ff 100%);
-  --gradient-hero: linear-gradient(135deg, #9fa7ff 0%, #c890ff 50%, #62fae3 100%);
-  --gradient-text: linear-gradient(135deg, #9fa7ff, #c890ff);
-  --gradient-text-hero: linear-gradient(135deg, #9fa7ff 0%, #dee5ff 50%, #c890ff 100%);
+  --glass-bg: rgba(16, 14, 38, 0.78);
+  --glass-subtle-bg: rgba(16, 14, 38, 0.5);
+  --glass-border-color: rgba(166, 139, 255, 0.14);
+  --code-glass-bg: rgba(0, 0, 0, 0.35);
+  --code-glass-border: rgba(166, 139, 255, 0.12);
+  --chip-bg: #1b1740;
+  --chip-text: #bdb8da;
+  --chip-hover-text: #f1eeff;
+  --chip-hover-shadow: rgba(166, 139, 255, 0.14);
+  --selection-bg: rgba(124, 77, 255, 0.45);
+  --selection-text: #ffffff;
+  --scrollbar-track: #0b0a1c;
+  --scrollbar-thumb: #2c2856;
+  --scrollbar-thumb-hover: #726c98;
+  --input-bg: rgba(0, 0, 0, 0.3);
+  --overlay-bg: rgba(7, 6, 26, 0.75);
+  --grid-line-color: rgba(166, 139, 255, 0.07);
+  --hero-glow: rgba(109, 59, 245, 0.32);
 
-  /* Button text on gradient */
-  --gradient-btn-text: #000a7b;
+  --gradient-primary: linear-gradient(135deg, #8b5cf6 0%, #6d3bf5 100%);
+  --gradient-hero: linear-gradient(135deg, #d6ccff 0%, #9b7bff 45%, #6d3bf5 100%);
+  --gradient-text: linear-gradient(120deg, #d6ccff 0%, #a68bff 100%);
+  --gradient-text-hero: linear-gradient(120deg, #d6ccff 0%, #a68bff 100%);
+  --gradient-btn-text: #ffffff;
 
-  /* Shadows */
-  --shadow-glow: 0 0 24px rgba(159, 167, 255, 0.2);
-  --shadow-glow-lg: 0 0 48px rgba(159, 167, 255, 0.15);
-  --shadow-glow-secondary: 0 0 24px rgba(98, 250, 227, 0.15);
-  --shadow-glow-tertiary: 0 0 24px rgba(200, 144, 255, 0.15);
-  --shadow-ambient: 0 24px 48px rgba(159, 167, 255, 0.08);
-  --shadow-soft: 0 2px 15px -3px rgba(0, 0, 0, 0.2);
+  --shadow-glow: 0 0 28px rgba(124, 77, 255, 0.35);
+  --shadow-glow-lg: 0 0 56px rgba(124, 77, 255, 0.28);
+  --shadow-glow-secondary: 0 0 24px rgba(245, 181, 83, 0.18);
+  --shadow-glow-tertiary: 0 0 24px rgba(214, 204, 255, 0.15);
+  --shadow-ambient: 0 24px 60px rgba(4, 3, 18, 0.55);
+  --shadow-soft: 0 2px 15px -3px rgba(0, 0, 0, 0.35);
 }
 
-/* ─── Light Mode ─── */
+/* ─── Light ─── */
 [data-theme='light'] {
-  --color-background: #f5f7ff;
-  --color-surface: #f5f7ff;
+  color-scheme: light;
+
+  --color-background: #f8f6ff;
+  --color-surface: #f8f6ff;
   --color-surface-container-lowest: #ffffff;
-  --color-surface-container-low: #eef1fb;
-  --color-surface-container: #e6eaf6;
-  --color-surface-container-high: #dde2f0;
-  --color-surface-container-highest: #d4daeb;
+  --color-surface-container-low: #ffffff;
+  --color-surface-container: #f0ecff;
+  --color-surface-container-high: #e7e1fb;
+  --color-surface-container-highest: #ddd5f7;
   --color-surface-bright: #ffffff;
-  --color-surface-variant: #dfe2ee;
-  --color-surface-dim: #d6daea;
+  --color-surface-variant: #e7e1fb;
+  --color-surface-dim: #e2dcf5;
 
-  --color-primary: #4a52c9;
-  --color-primary-container: #5b63d6;
-  --color-primary-dim: #3f47b5;
-  --color-primary-fixed: #5b63d6;
-  --color-primary-fixed-dim: #4a52c9;
+  --color-primary: #5b2ee0;
+  --color-primary-container: #6d3bf5;
+  --color-primary-dim: #4c22c9;
+  --color-primary-fixed: #6d3bf5;
+  --color-primary-fixed-dim: #5b2ee0;
 
-  --color-secondary: #007a6c;
-  --color-secondary-container: #b8f0e6;
-  --color-secondary-dim: #006b5f;
+  --color-secondary: #96560a;
+  --color-secondary-container: #ffe7c2;
+  --color-secondary-dim: #7d4705;
 
-  --color-tertiary: #8a3ec8;
-  --color-tertiary-container: #edd5ff;
-  --color-tertiary-dim: #7b30b8;
+  --color-tertiary: #4a32a8;
+  --color-tertiary-container: #e6defc;
+  --color-tertiary-dim: #3d2891;
 
   --color-error: #c42b42;
   --color-error-container: #ffd9de;
   --color-error-dim: #b01a32;
 
-  --color-on-background: #171c2e;
-  --color-on-surface: #171c2e;
-  --color-on-surface-variant: #5a6078;
-  --color-outline: #8a8fa4;
-  --color-outline-variant: #c3c8d8;
+  --color-on-background: #17132e;
+  --color-on-surface: #17132e;
+  --color-on-surface-variant: #5a5578;
+  --color-outline: #8a84a8;
+  --color-outline-variant: #d8d1f0;
   --color-on-primary: #ffffff;
-  --color-on-primary-container: #1b1f7a;
+  --color-on-primary-container: #ffffff;
   --color-on-secondary: #ffffff;
   --color-on-tertiary: #ffffff;
 
-  /* Glass / Misc */
-  --glass-bg: rgba(255, 255, 255, 0.75);
-  --glass-subtle-bg: rgba(255, 255, 255, 0.5);
-  --glass-border-color: rgba(195, 200, 216, 0.4);
-  --code-glass-bg: rgba(230, 234, 246, 0.8);
-  --code-glass-border: rgba(74, 82, 201, 0.15);
-  --chip-bg: #e6eaf6;
-  --chip-text: #5a6078;
-  --chip-hover-text: #007a6c;
-  --chip-hover-shadow: rgba(0, 122, 108, 0.12);
-  --selection-bg: rgba(74, 82, 201, 0.2);
-  --selection-text: #171c2e;
-  --scrollbar-track: #f5f7ff;
-  --scrollbar-thumb: #c3c8d8;
-  --scrollbar-thumb-hover: #8a8fa4;
-  --input-bg: rgba(230, 234, 246, 0.6);
-  --overlay-bg: rgba(245, 247, 255, 0.85);
-  --grid-line-color: rgba(74, 82, 201, 0.3);
+  --glass-bg: rgba(255, 255, 255, 0.82);
+  --glass-subtle-bg: rgba(255, 255, 255, 0.6);
+  --glass-border-color: rgba(91, 46, 224, 0.12);
+  --code-glass-bg: rgba(23, 19, 46, 0.04);
+  --code-glass-border: rgba(91, 46, 224, 0.12);
+  --chip-bg: #ece6fd;
+  --chip-text: #4f4a6e;
+  --chip-hover-text: #17132e;
+  --chip-hover-shadow: rgba(91, 46, 224, 0.12);
+  --selection-bg: rgba(109, 59, 245, 0.22);
+  --selection-text: #17132e;
+  --scrollbar-track: #f8f6ff;
+  --scrollbar-thumb: #d8d1f0;
+  --scrollbar-thumb-hover: #8a84a8;
+  --input-bg: #ffffff;
+  --overlay-bg: rgba(23, 19, 46, 0.45);
+  --grid-line-color: rgba(91, 46, 224, 0.06);
+  --hero-glow: rgba(139, 92, 246, 0.2);
 
-  /* Gradients */
-  --gradient-primary: linear-gradient(135deg, #5b63d6 0%, #4a52c9 100%);
-  --gradient-hero: linear-gradient(135deg, #5b63d6 0%, #8a3ec8 50%, #007a6c 100%);
-  --gradient-text: linear-gradient(135deg, #4a52c9, #8a3ec8);
-  --gradient-text-hero: linear-gradient(135deg, #4a52c9 0%, #171c2e 50%, #8a3ec8 100%);
-
-  /* Button text on gradient */
+  --gradient-primary: linear-gradient(135deg, #7c4dff 0%, #5b2ee0 100%);
+  --gradient-hero: linear-gradient(135deg, #8b5cf6 0%, #6d3bf5 50%, #4c22c9 100%);
+  --gradient-text: linear-gradient(120deg, #6d3bf5 0%, #4c22c9 100%);
+  --gradient-text-hero: linear-gradient(120deg, #6d3bf5 0%, #4c22c9 100%);
   --gradient-btn-text: #ffffff;
 
-  /* Shadows */
-  --shadow-glow: 0 0 24px rgba(74, 82, 201, 0.18);
-  --shadow-glow-lg: 0 0 48px rgba(74, 82, 201, 0.12);
-  --shadow-glow-secondary: 0 0 24px rgba(0, 122, 108, 0.12);
-  --shadow-glow-tertiary: 0 0 24px rgba(138, 62, 200, 0.12);
-  --shadow-ambient: 0 24px 48px rgba(23, 28, 46, 0.06);
-  --shadow-soft: 0 2px 15px -3px rgba(23, 28, 46, 0.08);
+  --shadow-glow: 0 0 24px rgba(109, 59, 245, 0.22);
+  --shadow-glow-lg: 0 0 48px rgba(109, 59, 245, 0.16);
+  --shadow-glow-secondary: 0 0 24px rgba(150, 86, 10, 0.12);
+  --shadow-glow-tertiary: 0 0 24px rgba(74, 50, 168, 0.12);
+  --shadow-ambient: 0 24px 60px rgba(60, 40, 140, 0.12);
+  --shadow-soft: 0 2px 15px -3px rgba(60, 40, 140, 0.12);
 }
 
 @layer base {
@@ -177,7 +171,7 @@ html {
 
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5rem;
+    scroll-padding-top: 5.5rem;
   }
 
   body {
@@ -186,50 +180,177 @@ html {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     overflow-x: hidden;
-    transition: background-color 0.4s ease, color 0.4s ease;
   }
 
-  /* Selection */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
   ::selection {
     background-color: var(--selection-bg);
     color: var(--selection-text);
   }
 
-  /* Scrollbar */
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+
   ::-webkit-scrollbar {
-    width: 6px;
+    width: 8px;
   }
   ::-webkit-scrollbar-track {
     background: var(--scrollbar-track);
   }
   ::-webkit-scrollbar-thumb {
     background: var(--scrollbar-thumb);
-    border-radius: 3px;
+    border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
     background: var(--scrollbar-thumb-hover);
   }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
 }
 
 @layer components {
-  /* ─── Glassmorphism ─── */
+  /* ─── Page frame ─── */
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .section {
+    @apply py-20 md:py-28;
+  }
+
+  .section-band {
+    background-color: var(--color-surface-container-low);
+    border-top: 1px solid var(--color-outline-variant);
+    border-bottom: 1px solid var(--color-outline-variant);
+  }
+
+  /* ─── Type ─── */
+  .eyebrow {
+    @apply font-inter text-xs font-semibold uppercase;
+    letter-spacing: 0.2em;
+    color: var(--color-primary);
+  }
+
+  .h-display {
+    @apply font-manrope font-extrabold;
+    font-size: clamp(2.4rem, 5.4vw, 4.25rem);
+    line-height: 1.04;
+    letter-spacing: -0.035em;
+    color: var(--color-on-background);
+  }
+
+  .h-section {
+    @apply font-manrope font-extrabold;
+    font-size: clamp(1.9rem, 3.6vw, 2.9rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    color: var(--color-on-background);
+  }
+
+  .lead {
+    @apply font-inter text-base md:text-lg;
+    line-height: 1.65;
+    color: var(--color-on-surface-variant);
+    max-width: 62ch;
+  }
+
+  .metric {
+    @apply font-manrope font-extrabold;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: var(--color-secondary);
+  }
+
+  /* ─── Buttons ─── */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-6 py-3.5 font-inter text-sm font-semibold;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+  }
+  .btn:active {
+    transform: translateY(1px);
+  }
+
+  .btn-primary {
+    background: var(--gradient-primary);
+    color: var(--gradient-btn-text);
+    box-shadow: 0 8px 24px -8px rgba(109, 59, 245, 0.7);
+  }
+  .btn-primary:hover {
+    box-shadow: 0 10px 32px -6px rgba(109, 59, 245, 0.85);
+    transform: translateY(-1px);
+  }
+
+  .btn-ghost {
+    color: var(--color-on-background);
+    border: 1px solid var(--color-outline-variant);
+    background: transparent;
+  }
+  .btn-ghost:hover {
+    border-color: var(--color-primary);
+    background: var(--color-surface-container);
+  }
+
+  /* ─── Surfaces ─── */
+  .panel {
+    background: var(--color-surface-container-low);
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 20px;
+  }
+
+  .panel-raised {
+    background: var(--color-surface-container);
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 20px;
+    box-shadow: var(--shadow-ambient);
+  }
+
+  .hairline {
+    border-color: var(--color-outline-variant);
+  }
+
+  .chip {
+    @apply inline-flex items-center rounded-full px-3 py-1.5 font-inter text-xs font-medium;
+    background: var(--chip-bg);
+    color: var(--chip-text);
+  }
+
+  /* ─── Kept for the chatbot and shared pieces ─── */
   .glass {
     background: var(--glass-bg);
-    backdrop-filter: blur(24px);
-    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
   }
 
   .glass-subtle {
     background: var(--glass-subtle-bg);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
   }
 
   .glass-border {
     border: 1px solid var(--glass-border-color);
   }
 
-  /* ─── Gradients ─── */
   .gradient-primary {
     background: var(--gradient-primary);
   }
@@ -245,52 +366,10 @@ html {
     background-clip: text;
   }
 
-  .gradient-text-hero {
-    background: var(--gradient-text-hero);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-
-  /* ─── Section Containers ─── */
-  .section-padding {
-    @apply px-6 lg:px-8 py-24 md:py-32;
-  }
-
-  .section-container {
-    @apply max-w-7xl mx-auto;
-  }
-
-  /* ─── Card Styles ─── */
-  .card {
-    background-color: var(--color-surface-container);
-    @apply rounded-2xl p-6 md:p-8;
-    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-
-  .card:hover {
-    background-color: var(--color-surface-container-high);
-    transform: translateY(-4px);
-  }
-
-  /* ─── Chip / Tag ─── */
-  .chip {
-    @apply inline-flex items-center px-3 py-1.5 rounded-full text-xs font-medium font-inter tracking-wide;
-    background: var(--chip-bg);
-    color: var(--chip-text);
-    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-  }
-
-  .chip:hover {
-    color: var(--chip-hover-text);
-    box-shadow: 0 0 16px var(--chip-hover-shadow);
-  }
-
-  /* ─── Code Glass Terminal ─── */
-  .code-glass {
-    background: var(--code-glass-bg);
-    border: 1px solid var(--code-glass-border);
-    border-radius: 12px;
+  .sui-card {
+    background: var(--color-surface-container-low);
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 16px;
   }
 }
 
@@ -300,61 +379,27 @@ html {
   }
 }
 
-/* ─── Background Animations ─── */
-@keyframes float {
-  0%, 100% {
-    transform: translate(0, 0) scale(1);
-  }
-  25% {
-    transform: translate(30px, -30px) scale(1.05);
-  }
-  50% {
-    transform: translate(-20px, 20px) scale(0.95);
-  }
-  75% {
-    transform: translate(20px, 10px) scale(1.02);
-  }
+/* ─── Hero backdrop ─── */
+.hero-backdrop {
+  background:
+    radial-gradient(ellipse 60% 55% at 12% 0%, var(--hero-glow) 0%, transparent 70%),
+    radial-gradient(ellipse 45% 50% at 100% 100%, var(--hero-glow) 0%, transparent 72%);
 }
 
-@keyframes float-reverse {
-  0%, 100% {
-    transform: translate(0, 0) scale(1);
-  }
-  25% {
-    transform: translate(-20px, 30px) scale(0.97);
-  }
-  50% {
-    transform: translate(30px, -20px) scale(1.04);
-  }
-  75% {
-    transform: translate(-10px, -15px) scale(1.01);
-  }
+.fine-grid {
+  background-image:
+    linear-gradient(var(--grid-line-color) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line-color) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), transparent 85%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), transparent 85%);
 }
 
-@keyframes gradient-shift {
-  0%, 100% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-}
-
-@keyframes pulse-glow {
-  0%, 100% {
-    opacity: 0.4;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.7;
-    transform: scale(1.05);
-  }
-}
-
-@keyframes slide-up {
+/* ─── Entrance: starts visible enough to read, then settles ─── */
+@keyframes rise-in {
   from {
-    opacity: 0;
-    transform: translateY(40px);
+    opacity: 0.35;
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
@@ -362,116 +407,35 @@ html {
   }
 }
 
-.animate-float {
-  animation: float 20s ease-in-out infinite;
+.rise-in {
+  animation: rise-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+.rise-in-2 {
+  animation: rise-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+}
+.rise-in-3 {
+  animation: rise-in 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.16s both;
 }
 
-.animate-float-reverse {
-  animation: float-reverse 25s ease-in-out infinite;
-}
-
-.animate-gradient {
-  background-size: 200% 200%;
-  animation: gradient-shift 60s ease infinite;
-}
-
-.animate-pulse-glow {
-  animation: pulse-glow 4s ease-in-out infinite;
-}
-
-.animate-slide-up {
-  animation: slide-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-}
-
-/* ─── Motion.dev Handles Animations Natively ─── */
-
-/* ─── Theme Toggle Animation ─── */
 @keyframes theme-toggle-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from { transform: rotate(-90deg) scale(0.6); opacity: 0; }
+  to { transform: rotate(0deg) scale(1); opacity: 1; }
 }
-
 .theme-toggle-icon {
-  animation: theme-toggle-spin 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  animation: theme-toggle-spin 0.35s ease-out;
 }
 
-/* ─── Skeleton Shimmer ─── */
-@keyframes shimmer {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(100%); }
+/* ─── FAQ ─── */
+details.faq > summary {
+  list-style: none;
+  cursor: pointer;
 }
-
-/* ═══════════════════════════════════════════════
-   SUI.IO-INSPIRED DESIGN UTILITIES
-   ═══════════════════════════════════════════════ */
-
-/* SUI dot grid */
-.dot-grid {
-  background-image: radial-gradient(circle, rgba(159, 167, 255, 0.18) 1px, transparent 1px);
-  background-size: 32px 32px;
+details.faq > summary::-webkit-details-marker {
+  display: none;
 }
-
-/* Section radial glows */
-.section-glow {
-  background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(159, 167, 255, 0.15) 0%, transparent 70%);
+details.faq .faq-icon {
+  transition: transform 0.25s ease;
 }
-.section-glow-secondary {
-  background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(98, 250, 227, 0.1) 0%, transparent 70%);
-}
-.section-glow-tertiary {
-  background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(200, 144, 255, 0.1) 0%, transparent 70%);
-}
-
-/* SUI-style card */
-.sui-card {
-  background: rgba(159, 167, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.07);
-  border-radius: 16px;
-  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.sui-card:hover {
-  background: rgba(159, 167, 255, 0.04);
-  border-color: rgba(255, 255, 255, 0.16);
-  box-shadow: 0 0 30px rgba(159, 167, 255, 0.1), 0 8px 32px rgba(0, 0, 0, 0.3);
-  transform: translateY(-3px);
-}
-
-/* Marquee */
-@keyframes marquee-scroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-.animate-marquee {
-  animation: marquee-scroll 35s linear infinite;
-  will-change: transform;
-}
-.animate-marquee:hover {
-  animation-play-state: paused;
-}
-
-/* Section border separator */
-.section-divider {
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-/* Announcement badge */
-.announcement-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 14px 6px 10px;
-  border-radius: 100px;
-  background: rgba(98, 250, 227, 0.08);
-  border: 1px solid rgba(98, 250, 227, 0.2);
-  color: #62fae3;
-  font-size: 0.75rem;
-  font-family: var(--font-inter, Inter, sans-serif);
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  transition: all 0.3s ease;
-  text-decoration: none;
-}
-.announcement-badge:hover {
-  background: rgba(98, 250, 227, 0.14);
-  border-color: rgba(98, 250, 227, 0.35);
+details.faq[open] .faq-icon {
+  transform: rotate(45deg);
 }
