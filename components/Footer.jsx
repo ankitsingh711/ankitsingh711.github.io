@@ -54,10 +54,10 @@ export default function Footer() {
           <ul className="mt-4 space-y-2.5">
             <li>
               <a
-                href="mailto:developerankit2127@gmail.com"
+                href="mailto:business@ankoder.com"
                 className="break-all font-inter text-sm text-on-background/85 transition-colors hover:text-primary"
               >
-                developerankit2127@gmail.com
+                business@ankoder.com
               </a>
             </li>
             <li>
