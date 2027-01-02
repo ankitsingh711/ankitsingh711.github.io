@@ -98,7 +98,13 @@ export default function Footer() {
       <div className="border-t hairline">
         <div className="container-page flex flex-col gap-2 pb-24 pt-6 sm:flex-row sm:items-center sm:justify-between lg:pb-6 lg:pr-44">
           <p className="font-inter text-xs text-on-surface-variant">© {year} Ankoder. All rights reserved.</p>
-          <p className="font-inter text-xs text-on-surface-variant">AI agents · Automation · AI products</p>
+          <p className="font-inter text-xs text-on-surface-variant">
+            <a href="/privacy" className="underline underline-offset-4 transition-colors hover:text-primary">
+              Privacy policy
+            </a>
+            <span aria-hidden="true"> · </span>
+            AI agents · Automation · AI products
+          </p>
         </div>
       </div>
     </footer>

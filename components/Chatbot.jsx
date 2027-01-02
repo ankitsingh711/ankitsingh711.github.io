@@ -286,7 +286,7 @@ export default function Chatbot() {
                   </div>
                   <div className="flex-1 relative">
                     <iframe
-                      src={`${CALENDLY_URL}?embed_type=Inline&hide_event_type_details=0&hide_gdpr_banner=1`}
+                      src={`${CALENDLY_URL}?embed_type=Inline&hide_event_type_details=0`}
                       width="100%"
                       height="100%"
                       frameBorder="0"
